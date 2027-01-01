@@ -6,6 +6,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SCRIET PYQ - B.Tech Previous Year Question Papers</title>
 <meta name="description" content="SCRIET Meerut B.Tech previous year question papers, sessional and external, branch and semester wise. Free for students.">
+#askbtn{display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#7a1f2b,#b03a48);border-radius:28px 28px 4px 28px;font-weight:700;padding:8px 18px 8px 8px}
+#askbtn b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#e8b43a;color:#3d1016}
+#qurio{position:fixed;right:16px;bottom:78px;width:min(320px,calc(100vw - 32px));z-index:6;background:var(--card);border:2px solid #e8b43a;border-radius:20px 20px 4px 20px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.qhead{background:linear-gradient(135deg,#7a1f2b,#b03a48);color:#fff;padding:12px 16px;font:700 1.3rem Georgia,serif;position:relative}
+.qhead small{display:block;color:#f6d68a;font:.8rem system-ui,sans-serif}
+#qclose{position:absolute;right:10px;top:10px;background:none;border:0;color:#fff;font-size:1.4rem;padding:0 6px}
+#qurio .bubble{margin:12px;padding:8px 12px;background:var(--bg);color:var(--ink);border-radius:14px 14px 14px 2px;width:fit-content}
+#qtext{display:block;width:calc(100% - 24px);margin:0 12px;font:inherit;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+#qsend{display:block;margin:10px 12px 12px auto;background:#e8b43a;color:#3d1016;border:0;border-radius:20px;font-weight:700;padding:8px 20px}
 <style>
 :root{--bg:#f3f6fb;--card:#fff;--ink:#14213d;--soft:#55617a;--line:#cdd6e6;--blue:#1d4ed8;--on:#fff;color-scheme:light}
 :root[data-theme="dark"]{--bg:#0f1626;--card:#18223a;--ink:#e8edf7;--soft:#a6b2cb;--line:#2e3b5c;--blue:#8fb0ff;--on:#0f1626;color-scheme:dark}
@@ -180,15 +189,21 @@ $("theme").onchange = () => {
 if(FORM_LINK){ $("request").hidden = false; $("request").querySelector("a").href = FORM_LINK; }
 show();
 </script>
-<button id="askbtn" type="button">For any doubt???</button>
+<button id="askbtn" type="button"><b>?</b> Qurio</button>
+<section id="qurio" aria-label="Qurio" hidden>
+  <div class="qhead">Qurio<small>Doubt poochho, seedha mail par</small><button id="qclose" type="button" aria-label="Close">×</button></div>
+  <p class="bubble">Hi! Apna doubt neeche likho 👇</p>
+  <textarea id="qtext" rows="4" placeholder="Yahan likho..." aria-label="Your doubt"></textarea>
+  <button id="qsend" type="button">Send ➤</button>
+</section>
 <script>
-// Apna email neeche " " ke andar daalo
 const MY_EMAIL = "mr.abhinay05@gmail.com";
-document.getElementById("askbtn").onclick = () => {
-  if(!MY_EMAIL){ document.getElementById("askbtn").textContent = "Email not added yet"; return; }
-  location.href = "mailto:" + MY_EMAIL +
-    "?subject=" + encodeURIComponent("Doubt from PYQ website") +
-    "&body=" + encodeURIComponent("Name:\nBranch and semester:\nMy doubt:\n");
+const qp = document.getElementById("qurio"), qt = document.getElementById("qtext");
+document.getElementById("askbtn").onclick = () => { qp.hidden = !qp.hidden; };
+document.getElementById("qclose").onclick = () => { qp.hidden = true; };
+document.getElementById("qsend").onclick = () => {
+  if(!qt.value.trim()){ qt.focus(); return; }
+  location.href = "mailto:" + MY_EMAIL + "?subject=" + encodeURIComponent("Qurio doubt") + "&body=" + encodeURIComponent(qt.value);
 };
 </script>
 </body>
