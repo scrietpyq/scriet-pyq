@@ -2,19 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="google-site-verification" content="UXz4Lux3DW6Zy-liQT9d_klgBnGSfw8QCIq1kbQcwLQ" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SCRIET PYQ - B.Tech Previous Year Question Papers</title>
 <meta name="description" content="SCRIET Meerut B.Tech previous year question papers, sessional and external, branch and semester wise. Free for students.">
-#askbtn{display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#7a1f2b,#b03a48);border-radius:28px 28px 4px 28px;font-weight:700;padding:8px 18px 8px 8px}
-#askbtn b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#e8b43a;color:#3d1016}
-#qurio{position:fixed;right:16px;bottom:78px;width:min(320px,calc(100vw - 32px));z-index:6;background:var(--card);border:2px solid #e8b43a;border-radius:20px 20px 4px 20px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.3)}
-.qhead{background:linear-gradient(135deg,#7a1f2b,#b03a48);color:#fff;padding:12px 16px;font:700 1.3rem Georgia,serif;position:relative}
-.qhead small{display:block;color:#f6d68a;font:.8rem system-ui,sans-serif}
-#qclose{position:absolute;right:10px;top:10px;background:none;border:0;color:#fff;font-size:1.4rem;padding:0 6px}
-#qurio .bubble{margin:12px;padding:8px 12px;background:var(--bg);color:var(--ink);border-radius:14px 14px 14px 2px;width:fit-content}
-#qtext{display:block;width:calc(100% - 24px);margin:0 12px;font:inherit;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
-#qsend{display:block;margin:10px 12px 12px auto;background:#e8b43a;color:#3d1016;border:0;border-radius:20px;font-weight:700;padding:8px 20px}
 <style>
 :root{--bg:#f3f6fb;--card:#fff;--ink:#14213d;--soft:#55617a;--line:#cdd6e6;--blue:#1d4ed8;--on:#fff;color-scheme:light}
 :root[data-theme="dark"]{--bg:#0f1626;--card:#18223a;--ink:#e8edf7;--soft:#a6b2cb;--line:#2e3b5c;--blue:#8fb0ff;--on:#0f1626;color-scheme:dark}
@@ -94,6 +84,33 @@ footer{padding-bottom:84px}
 @keyframes pulse{50%{transform:scale(1.1);box-shadow:0 0 0 8px rgba(232,180,58,.35)}}
 #askbtn{animation:pulse 1.6s ease-in-out infinite}
 }
+#askbtn{display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#7a1f2b,#b03a48);border-radius:28px 28px 4px 28px;font-weight:700;padding:8px 18px 8px 8px}
+#askbtn b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#e8b43a;color:#3d1016}
+#qurio{position:fixed;right:16px;bottom:78px;width:min(320px,calc(100vw - 32px));z-index:6;background:var(--card);border:2px solid #e8b43a;border-radius:20px 20px 4px 20px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.qhead{background:linear-gradient(135deg,#7a1f2b,#b03a48);color:#fff;padding:12px 16px;font:700 1.3rem Georgia,serif;position:relative}
+.qhead small{color:#f6d68a;font:.8rem system-ui,sans-serif}
+#qclose{position:absolute;right:10px;top:10px;background:none;border:0;color:#fff;font-size:1.4rem;padding:0 6px}
+#qurio .bubble{margin:12px;padding:8px 12px;background:var(--bg);color:var(--ink);border-radius:14px 14px 14px 2px;width:fit-content}
+#qtext{display:block;width:calc(100% - 24px);margin:0 12px;font:inherit;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+#qsend{display:block;margin:10px 12px 12px auto;background:#e8b43a;color:#3d1016;border:0;border-radius:20px;font-weight:700;padding:8px 20px}
+.filters [hidden]{display:none}
+.chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr))}
+.chips button{padding:9px 6px;font-weight:700}
+#reset{margin-bottom:12px;border-color:#e8b43a}
+.chips{display:flex;flex-wrap:nowrap;gap:4px}
+.chips button{flex:1 1 0;min-width:0;padding:7px 0;font-size:clamp(.68rem,3vw,.95rem)}
+.filters{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px}
+.filters #q{flex:1 0 100%}
+.filters select{flex:1 1 0;min-width:0;width:auto}
+.filters #reset{flex:none;margin:0;white-space:nowrap}
+@media (max-width:520px){.filters select{padding:8px 2px;font-size:.8rem}.filters #reset{padding:8px 6px;font-size:.75rem}}
+.filters #q{flex:0 0 50%;margin-right:50%;padding:5px 10px;font-size:.9rem}
+.filters select{flex:1 1 0;padding-top:10px;padding-bottom:10px}
+.filters #reset{padding:4px 6px;font-size:.7rem;align-self:center}
+@media (prefers-reduced-motion:no-preference){
+#reset{transition:transform .2s,background .2s,color .2s}
+#reset:hover,#reset:active{transform:scale(1.12);background:#7a1f2b;color:#fff}
+}
 </style>
 </head>
 <body>
@@ -104,10 +121,12 @@ footer{padding-bottom:84px}
   <div class="chips" id="chips"></div>
   <div class="filters">
     <input id="q" type="search" placeholder="Search subject" aria-label="Search subject">
-    <select id="branch" aria-label="Branch"><option value="">All branches</option></select>
+    <select id="branch" aria-label="Branch" hidden><option value="">All branches</option></select>
     <select id="sem" aria-label="Semester"><option value="">All semesters</option></select>
-    <select id="type" aria-label="Exam type"><option value="">All exams</option><option value="Sessional 1">Sessional 1</option><option value="Sessional 2">Sessional 2</option><option value="Sessional 3">Sessional 3</option><option value="External">External (Semester)</option></select>
+    <select id="type" aria-label="Exam type"><option value="">All exams</option><option value="Sessional">Sessional</option><option value="External">External (Semester)</option></select>
+    <select id="sno" aria-label="Sessional number" hidden><option value="Sessional 1">Sessional 1</option><option value="Sessional 2">Sessional 2</option><option value="Sessional 3">Sessional 3</option></select>
     <select id="year" aria-label="Year"><option value="">All years</option></select>
+    <button id="reset" type="button">✕ Remove filters</button>
   </div>
   <p id="count" aria-live="polite"></p>
   <ul id="list"></ul>
@@ -139,9 +158,11 @@ for(let n = 1; n <= 8; n++) $("sem").add(new Option("Semester " + n, n));
 fill($("year"), papers.map(p => p.year).sort((a,b) => b-a));
 
 function show(){
-  const q = $("q").value.trim().toLowerCase(), br = $("branch").value, sm = $("sem").value, y = $("year").value, t = $("type").value;
+  if(!$("sno").value) $("sno").value = "Sessional 1";
+  const q = $("q").value.trim().toLowerCase(), br = $("branch").value, sm = $("sem").value, y = $("year").value, t = $("type").value, n = $("sno").value;
+  $("sno").hidden = t !== "Sessional";
   const found = papers.filter(p =>
-    p.subject.toLowerCase().includes(q) && (!br || p.branch === br) && (!sm || String(p.sem) === sm) && (!y || String(p.year) === y) && (!t || p.type === t));
+    p.subject.toLowerCase().includes(q) && (!br || p.branch === br) && (!sm || String(p.sem) === sm) && (!y || String(p.year) === y) && (!t || p.type.startsWith(t)) && (t !== "Sessional" || !n || p.type === n));
   $("list").replaceChildren(...found.map(p => {
     const li = document.createElement("li"), info = document.createElement("div"),
           sub = document.createElement("small"), a = document.createElement("a");
@@ -166,13 +187,17 @@ function show(){
     $("list").append(li);
   }
 }
-["q","branch","sem","type","year"].forEach(id => $(id).addEventListener("input", show));
+["q","branch","sem","type","sno","year"].forEach(id => $(id).addEventListener("input", show));
 [["", "All"], ...Object.entries(branches)].forEach(([code, name]) => {
   const b = document.createElement("button");
   b.type = "button"; b.value = code; b.textContent = code || name; b.title = name;
   b.onclick = () => { $("branch").value = code; show(); };
   $("chips").append(b);
 });
+$("reset").onclick = () => {
+  ["q","branch","sem","type","sno","year"].forEach(id => $(id).value = "");
+  show();
+};
 function theme(t){
   document.documentElement.dataset.theme = t;
   document.documentElement.style.colorScheme = t;
@@ -189,7 +214,7 @@ $("theme").onchange = () => {
 if(FORM_LINK){ $("request").hidden = false; $("request").querySelector("a").href = FORM_LINK; }
 show();
 </script>
-<button id="askbtn" type="button"><b>?</b> Qurio</button>
+<button id="askbtn" type="button" aria-expanded="false"><b>?</b> Qurio</button>
 <section id="qurio" aria-label="Qurio" hidden>
   <div class="qhead">Qurio<small>Doubt poochho, seedha mail par</small><button id="qclose" type="button" aria-label="Close">×</button></div>
   <p class="bubble">Hi! Apna doubt neeche likho 👇</p>
@@ -198,12 +223,13 @@ show();
 </section>
 <script>
 const MY_EMAIL = "mr.abhinay05@gmail.com";
-const qp = document.getElementById("qurio"), qt = document.getElementById("qtext");
-document.getElementById("askbtn").onclick = () => { qp.hidden = !qp.hidden; };
-document.getElementById("qclose").onclick = () => { qp.hidden = true; };
+const qb = document.getElementById("askbtn"), qp = document.getElementById("qurio"), qt = document.getElementById("qtext");
+function qopen(o){ qp.hidden = !o; qb.setAttribute("aria-expanded", o); if(o) qt.focus(); }
+qb.onclick = () => qopen(qp.hidden);
+document.getElementById("qclose").onclick = () => qopen(false);
 document.getElementById("qsend").onclick = () => {
-  if(!qt.value.trim()){ qt.focus(); return; }
-  location.href = "mailto:" + MY_EMAIL + "?subject=" + encodeURIComponent("Qurio doubt") + "&body=" + encodeURIComponent(qt.value);
+  if(!qt.value.trim()){ qt.placeholder = "Pehle apna doubt likho"; qt.focus(); return; }
+  location.href = "mailto:" + MY_EMAIL + "?subject=" + encodeURIComponent("Qurio: doubt from PYQ website") + "&body=" + encodeURIComponent(qt.value);
 };
 </script>
 </body>
