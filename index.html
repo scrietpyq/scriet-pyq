@@ -216,9 +216,9 @@ show();
 </script>
 <button id="askbtn" type="button" aria-expanded="false"><b>?</b> Qurio</button>
 <section id="qurio" aria-label="Qurio" hidden>
-  <div class="qhead">Qurio<small>Doubt poochho, seedha mail par</small><button id="qclose" type="button" aria-label="Close">×</button></div>
-  <p class="bubble">Hi! Apna doubt neeche likho 👇</p>
-  <textarea id="qtext" rows="4" placeholder="Yahan likho..." aria-label="Your doubt"></textarea>
+  <div class="qhead">Qurio<small>Ask your doubt, straight to email</small><button id="qclose" type="button" aria-label="Close">×</button></div>
+  <p class="bubble">Hi! Write your doubt below 👇</p>
+  <textarea id="qtext" rows="4" placeholder="Type here..." aria-label="Your doubt"></textarea>
   <button id="qsend" type="button">Send ➤</button>
 </section>
 <script>
@@ -228,7 +228,7 @@ function qopen(o){ qp.hidden = !o; qb.setAttribute("aria-expanded", o); if(o) qt
 qb.onclick = () => qopen(qp.hidden);
 document.getElementById("qclose").onclick = () => qopen(false);
 document.getElementById("qsend").onclick = () => {
-  if(!qt.value.trim()){ qt.placeholder = "Pehle apna doubt likho"; qt.focus(); return; }
+  if(!qt.value.trim()){ qt.placeholder = "Please write your doubt first"; qt.focus(); return; }
   location.href = "mailto:" + MY_EMAIL + "?subject=" + encodeURIComponent("Qurio: doubt from PYQ website") + "&body=" + encodeURIComponent(qt.value);
 };
 </script>
